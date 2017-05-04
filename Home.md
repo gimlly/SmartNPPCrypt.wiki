@@ -57,7 +57,7 @@
 
 
 ## Protocol
-![protocol](https://docs.google.com/drawings/d/1QxTjEiDLyaPT_kjM16zehSQcTe87AKkR9m0XLqhuZE4/edit)
+![protocol](https://github.com/gimlly/SmartNPPCrypt/blob/master/Protocol.jpg)
 
 
 
