@@ -7,11 +7,7 @@ This plugin was developed by
 * Matej Kušnier
 * Simon Nespešný
 
-APDU commands
-1. build secure channel
-2. mutual authentication
-3. encrypt/decrypt key
-
+April/May 2017
 
 
 
