@@ -37,7 +37,7 @@ Then the channel is ready to transmit File encryption keys to the card, which en
 
     LC -- 0xc0 - length of padded data
 
-    data -- generator^random_b mod modulo || random padding to 192(modulus length)
+    data -- generator^random_b mod modulus = parameter B (192 bytes)
 
 ### Response:
-    data -- length of parameter A || parameter A || random padding to 192(modulus length)
+    data -- generator^random_a mod modulus = parameter A (192 bytes)
