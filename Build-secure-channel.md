@@ -6,14 +6,14 @@ use build.xml provided in the repository, delete other applets from JavaCard.
 
 run ant to create .cap file:
 
-ant simpleapplet
+    ant simpleapplet
 
 Installation parameters for card are:
 * 4 bytes of PIN
 * 16 bytes of pbkdf2 hash of pin (needs to be precomputed from PIN)
 * 16 bytes long-term KEK
 
-gp -install simpleapplet.cap -param 01020304000102030405060708090a0b0c0d0e0fffffffffffffffffffffffffffffffff
+    gp -install simpleapplet.cap -param 01020304000102030405060708090a0b0c0d0e0fffffffffffffffffffffffffffffffff
 
 ## Build secure channel
 
